@@ -1,4 +1,7 @@
-const loads = [
+"use client";
+
+import { useState } from "react";
+import { useLoadSearch } from "../lib/useLoadSearch"; // adjust path if neededconst loads = [
   {
     tag: "Best Match",
     lane: "Denver, CO → Phoenix, AZ",
